@@ -1,0 +1,9 @@
+[project]
+name = "director-workbench"
+version = "0.1.0"
+description = "Independent local director workbench server and editing tools"
+requires-python = "==3.12.14"
+dependencies = []
+
+[tool.uv]
+package = false

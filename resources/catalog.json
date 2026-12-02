@@ -1,0 +1,125 @@
+[
+  {
+    "file": "skills/qwen-image-skill.md",
+    "kind": "SKILL.md · 只读参考",
+    "title": "Qwen Image 2.1 本地图片工作流"
+  },
+  {
+    "file": "skills/minimax-h3-skill.md",
+    "kind": "SKILL.md · 只读参考",
+    "title": "MiniMax H3 中文执行规范"
+  },
+  {
+    "file": "skills/novel-to-h3-skill.md",
+    "kind": "SKILL.md · 只读参考",
+    "title": "小说到 H3 工作流"
+  },
+  {
+    "file": "skills/local-model-router-skill.md",
+    "kind": "SKILL.md · 只读参考",
+    "title": "本地模型总路由"
+  },
+  {
+    "file": "skills/style-and-scene-skill.md",
+    "kind": "风格与场景 Skill · 身份一致性规则",
+    "title": "生活剧风格提示词与场景 Skill"
+  },
+  {
+    "file": "skills/video-postprocess-skill.md",
+    "kind": "SKILL.md · 只读参考",
+    "title": "视频后处理"
+  },
+  {
+    "file": "docs/character-consistency-guide.md",
+    "kind": "搭建说明",
+    "title": "人物一致性搭建说明"
+  },
+  {
+    "file": "docs/h3-consistency-acceptance-report.md",
+    "kind": "验收报告",
+    "title": "已有 H3 角色一致性验收报告"
+  },
+  {
+    "file": "docs/online-asset-libraries.md",
+    "kind": "在线免费素材库目录 · 许可提醒",
+    "title": "在线场景与视觉素材库"
+  },
+  {
+    "file": "h3-launcher-skills-guide.md",
+    "kind": "本机 Skill 注册表说明 · 只读参考",
+    "title": "H3 启动器角色 / 风格 / 场景 / 动作 Skill"
+  },
+  {
+    "file": "h3-launcher-skills.json",
+    "kind": "本机 Skill 注册表原文件 · 只读参考",
+    "title": "H3 启动器 skills.json 原始注册表"
+  },
+  {
+    "title": "ComfyUI H3 图生视频字段范围配置（辅助文件）",
+    "file": "comfyui-settings/MiniMax_H3_i2v.json.ranges.json",
+    "source": "D:\\LocalAI\\MiniMax-H3\\ComfyUI_windows_portable\\ComfyUI\\user\\default\\workflows\\MiniMax_H3_i2v.json.ranges.json",
+    "kind": "ComfyUI 字段范围侧车文件（不是工作流）"
+  },
+  {
+    "title": "ComfyUI H3 文生视频字段范围配置（辅助文件）",
+    "file": "comfyui-settings/MiniMax_H3_t2v.json.ranges.json",
+    "source": "D:\\LocalAI\\MiniMax-H3\\ComfyUI_windows_portable\\ComfyUI\\user\\default\\workflows\\MiniMax_H3_t2v.json.ranges.json",
+    "kind": "ComfyUI 字段范围侧车文件（不是工作流）"
+  },
+  {
+    "file": "docs/她们在等你-导演手册.md",
+    "kind": "导演手册 · 镜头/布光/场景/运动",
+    "title": "《她们在等你》60秒真人电影导演手册"
+  },
+  {
+    "file": "docs/真实惊悚风格与布光运镜库.md",
+    "kind": "风格/场景/布光/运镜素材卡",
+    "title": "真人写实惊悚导演素材卡"
+  },
+  {
+    "file": "skills/director-workflow-integration.md",
+    "kind": "导演台主流程 · 已融合 · 视频",
+    "title": "导演台视频工作流融合规范"
+  },
+  {
+    "file": "skills/cinema-dna-21x9x3/SKILL.md",
+    "kind": "外部 Skill · 电影镜头/运镜/连续性 · 只读参考",
+    "title": "CINEMA DNA 电影镜头系统"
+  },
+  {
+    "file": "skills/fantasy-movie-poster-skill/SKILL.md",
+    "kind": "外部 Skill · 海报设计 · 只读参考",
+    "title": "梵想电影海报设计系统"
+  },
+  {
+    "file": "skills/fantasy-dongfang-jianyuehaibao/SKILL.md",
+    "kind": "外部 Skill · 东方文化编辑海报 · 只读参考",
+    "title": "东方文化编辑海报系统"
+  },
+  {
+    "file": "skills/regional-culture-poster/SKILL.md",
+    "kind": "外部 Skill · 地域文化海报 · 只读参考",
+    "title": "Regional Culture Poster"
+  },
+  {
+    "file": "skills/culture-fragment-poster-engine/SKILL.md",
+    "kind": "外部 Skill · 文化素材索引/海报 · 只读参考",
+    "title": "Culture Fragment Poster Engine"
+  },
+  {
+    "file": "skills/fantasy-photography-simulation/SKILL.md",
+    "kind": "外部 Skill · 摄影质感/组图 · 只读参考",
+    "title": "Fantasy 摄影模拟"
+  },
+  {
+    "file": "skills/window-scenery-skill/SKILL.md",
+    "kind": "外部 Skill · 车窗风景摄影 · 只读参考",
+    "title": "车窗里的风景"
+  },
+  {
+    "file": "docs/NVIDIA-Model-Optimizer-评估说明.md",
+    "kind": "本地模型优化 · 候选评估 · 未安装",
+    "title": "NVIDIA Model Optimizer 评估说明",
+    "source": "https://github.com/NVIDIA/Model-Optimizer"
+  }
+]

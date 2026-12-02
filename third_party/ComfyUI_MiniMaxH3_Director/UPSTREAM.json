@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director",
+  "declared_version": "1.0.0",
+  "license": "Apache-2.0",
+  "required_comfyui": " >=0.30.0",
+  "source_snapshot": "copied byte-for-byte from the archived Director-Workbench plugin extraction; original D: archive remains unchanged",
+  "upstream_base_commit": "unknown; source snapshot has no .git metadata",
+  "current_upstream_commit": "3cbc048b3ed5fbf993f4d7819557782f4a5ebb0c",
+  "comparison_to_current_head": {
+    "identical": 44,
+    "eol_only": 31,
+    "content_different": 25,
+    "current_upstream_only": 11,
+    "nearest_history_commit_candidates": [
+      "d9d628727a975f1184a2baecc398190c6376e800",
+      "62e70f4faedcde1cd24823033d0501708390d550"
+    ],
+    "content_patch_attribution": "unresolved; cannot separate original snapshot age from local modifications"
+  },
+  "snapshot_file_count": 100,
+  "snapshot_bytes": 2483810,
+  "snapshot_tree_sha256": "695624ad3d56fb02846ea3ee2f7dccb0024e61ae2b08d189a5f0408a8ae5304d",
+  "dependencies": "requirements.txt uses unpinned ranges; fully locked compatibility set not yet audited",
+  "note": "bundled as a private snapshot for audit/installation work; public redistribution remains pending dependency, provenance and privacy review"
+}

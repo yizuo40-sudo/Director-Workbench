@@ -1,0 +1,7 @@
+Director Workbench third-party notices
+
+This project's original code and documentation are licensed under Apache License 2.0; see LICENSE.
+
+The source snapshot in third_party/ComfyUI_MiniMaxH3_Director retains its upstream Apache License 2.0 and included notices. It is a third-party component and is not relicensed by this repository.
+
+ComfyUI, custom nodes, Python and Node packages, models, FFmpeg, Blender, and other external software retain their own licenses and terms. Installation links and user acceptance are handled separately; users must review each provider's terms. No model weights or user-created project assets are included in this repository.

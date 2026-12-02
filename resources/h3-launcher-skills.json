@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "style_minidv",
+      "name": "MiniDV 纪实",
+      "lora": "",
+      "trigger": "",
+      "strength": 0.7,
+      "prompt_rules": "2000年代初家用 MiniDV 质感，低对比、泛白、轻微数字噪点，真实自然光，克制的手持镜头。"
+    },
+    {
+      "id": "style_quiet_cinema",
+      "name": "安静电影感",
+      "lora": "",
+      "trigger": "",
+      "strength": 0.7,
+      "prompt_rules": "安静克制的生活电影质感，柔和自然光，细腻层次，缓慢镜头推进，真实环境声。"
+    },
+    {
+      "name": "Studio 1939 · 复古动画轻量",
+      "filename": "studio1939-light.safetensors",
+      "trigger": "gulliv3r",
+      "strength": 0.65,
+      "prompt_rules": "1930年代动画工作室风格，水粉背景、暖色胶片调色和手绘笔触；建议低强度叠加人物 Skill。",
+      "license": "MiniMax H3 Community License",
+      "source": "lovis93/studio-1939-old-animation-lora-minimax-h3",
+      "id": "style_studio1939_light",
+      "lora": "studio1939-light.safetensors"
+    },
+    {
+      "name": "16Bit Pixel · 复古像素动画",
+      "filename": "16bit-pixel.safetensors",
+      "trigger": "",
+      "strength": 0.75,
+      "prompt_rules": "SNES 时代 16-bit 像素动画：大像素块、阶梯轮廓、受限调色板和定格式角色动作；适合作为明确的单一风格，不要与 Studio 1939 同时叠加。",
+      "license": "MiniMax H3 Community License",
+      "source": "KennethFal/16bit-pixel-lora-minimax-h3",
+      "id": "style_pixel16",
+      "lora": "16bit-pixel.safetensors"
+    },
+    {
+      "name": "Studio 1939 · 复古动画强风格",
+      "filename": "studio1939-strong.safetensors",
+      "trigger": "gulliv3r",
+      "strength": 0.45,
+      "prompt_rules": "强烈的1930年代手绘动画质感，水粉背景、暖色胶片调色和经典角色动画；不要与其他强风格 LoRA 叠加。",
+      "license": "MiniMax H3 Community License",
+      "source": "lovis93/studio-1939-old-animation-lora-minimax-h3",
+      "id": "style_studio1939_strong",
+      "lora": "studio1939-strong.safetensors"
+    }
+  ],
+  "characters": [
+    {
+      "id": "character_linjie",
+      "name": "小巷林姐（当前资产）",
+      "asset_id": "h3-1790109922",
+      "lora": "",
+      "trigger": "CHARACTER_TOKEN",
+      "strength": 0.85,
+      "prompt_rules": "保持参考人物的脸部特征、发型、身材比例和服饰连续；近景优先保持眼睛、鼻子、嘴部比例稳定。"
+    },
+    {
+      "name": "H3 Realism People · 人物近景",
+      "filename": "h3-realism-people-t2v-i2v-r2v.safetensors",
+      "trigger": "r34l1sm",
+      "strength": 0.8,
+      "prompt_rules": "增强人物近景、自然皮肤纹理、眼神和微表情稳定性；适合主角近景，不替代角色身份资产。",
+      "license": "MiniMax H3 Community License",
+      "source": "fal/MiniMax-H3-Realism-People-LoRA",
+      "id": "people_realism",
+      "lora": "h3-realism-people-t2v-i2v-r2v.safetensors"
+    },
+    {
+      "id": "character_character_woman30_20260923",
+      "name": "30岁知性女性 · 人物一致性",
+      "asset_id": "character_woman30_20260923",
+      "lora": "h3_character_character_woman30_20260923.safetensors",
+      "trigger": "CHARACTER_TOKEN",
+      "strength": 0.85,
+      "prompt_rules": "保持同一女性的脸部比例、深棕色中长发、耳饰、黑色服装和身材比例；动作与场景变化时仍保持人物身份一致。"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_old_alley",
+      "name": "旧城区小巷",
+      "lora": "",
+      "trigger": "",
+      "strength": 0.6,
+      "prompt_rules": "旧城区生活小巷，低层住宅、斑驳墙面、自然杂物和生活痕迹，保持同一年代和空间气质。"
+    },
+    {
+      "id": "scene_quiet_kitchen",
+      "name": "清晨旧厨房",
+      "lora": "",
+      "trigger": "",
+      "strength": 0.6,
+      "prompt_rules": "旧式家庭厨房，晨间侧窗自然光、搪瓷器皿、木质和金属生活物件，空间连续，不新增现代电器。"
+    },
+    {
+      "id": "scene_small_courtyard",
+      "name": "安静生活院落",
+      "lora": "",
+      "trigger": "",
+      "strength": 0.6,
+      "prompt_rules": "低层住宅小院，晾晒衣物、旧墙面、盆栽和自然生活痕迹，柔和日光，保持固定空间布局。"
+    },
+    {
+      "name": "Camera Motion · 镜头运动",
+      "filename": "camera_motion_h3_lora_v1_1000_pruned.safetensors",
+      "trigger": "camera motion",
+      "strength": 0.9,
+      "prompt_rules": "必须把 camera motion 放在提示词开头；用于 slow push-in、pull-back、handheld tracking、slow orbit、aerial、crane reveal 和 close-up 等镜头运动。建议强度 0.8-1.0。",
+      "license": "Apache-2.0",
+      "source": "Jojocodex/minimax-h3-Camera-Motion-lora",
+      "id": "motion_camera",
+      "lora": "camera_motion_h3_lora_v1_1000_pruned.safetensors"
+    },
+    {
+      "name": "Better Human Motion · 人物动作稳定",
+      "filename": "better_motion_h3_lora_v1_500.safetensors",
+      "trigger": "",
+      "strength": 0.6,
+      "prompt_rules": "改善人物动作自然度与时间连续性；建议强度 0.4-0.8，适用于主角走路、转身、拿取物品等动作；不要和多个运动 LoRA 同时高强度叠加。",
+      "license": "Apache-2.0",
+      "source": "vpakarinen/better-human-motion-h3-lora",
+      "id": "motion_human",
+      "lora": "better_motion_h3_lora_v1_500.safetensors"
+    }
+  ],
+  "description": "H3 Skill registry. A Skill combines an optional LoRA, trigger token, prompt rules and an optional character asset."
+}

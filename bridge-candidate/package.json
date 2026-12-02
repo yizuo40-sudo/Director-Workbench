@@ -1,0 +1,16 @@
+{
+  "name": "director-workbench-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Authenticated MCP bridge to the existing local Director Workbench API",
+  "scripts": {
+    "start": "node server.mjs",
+    "test:lifecycle": "node --test test-service-lifecycle.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.1",
+    "express": "5.2.1",
+    "zod": "4.6.5"
+  }
+}
