@@ -1,6 +1,6 @@
-# Director Workbench｜你的个人电影制作工作台
+# 本地 AI 短剧与电影制作工作台｜Director Workbench
 
-**告别复杂的节点连线。用工作台控制人物、场景、镜头与成片。**
+**用一个可视化工作台管理人物一致性、AI 生图与视频镜头、素材、字幕和剪辑。** ComfyUI 等引擎在后台运行，创作者无需手动连接复杂节点；可用能力取决于已配置的模型与工具。
 
 **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.** · [English](README.en.md)
 

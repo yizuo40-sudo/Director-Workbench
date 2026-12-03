@@ -1,6 +1,6 @@
-# Director Workbench | Your Personal Film-Making Workspace
+# Local AI Short-Film & Short-Drama Workbench | Director Workbench
 
-**No complex node wiring. Control characters, scenes, shots, and your film in one visual workspace.**
+**Manage character consistency, AI images and video shots, assets, subtitles, and editing in one visual workspace.** Engines such as ComfyUI run in the background, so creators do not need to wire complex nodes by hand. Available functions depend on configured models and tools.
 
 **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.** · [中文](README.md)
 
