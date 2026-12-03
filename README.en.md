@@ -1,5 +1,7 @@
 # Local AI Short-Film & Short-Drama Workbench | Director Workbench
 
+[![CPU Core CI](https://github.com/yizuo40-sudo/Director-Workbench/actions/workflows/cpu-core-tests.yml/badge.svg?branch=main)](https://github.com/yizuo40-sudo/Director-Workbench/actions/workflows/cpu-core-tests.yml)
+
 **Manage character consistency, AI images and video shots, assets, subtitles, and editing in one visual workspace.** Engines such as ComfyUI run in the background, so creators do not need to wire complex nodes by hand. Available functions depend on configured models and tools.
 
 **Your Personal Local AI Film Studio — No Node Wiring. From Idea to Film.** · [中文](README.md)
